@@ -34,7 +34,7 @@ Before starting the workshop, ensure you have:
    cd aifoundry-notebook
    ```
 
-2. **Install pip in powershell**:
+2. **Install pip in powershell (Optional)**:
    ```bash
    # Windows (PowerShell)   
 
@@ -54,10 +54,8 @@ Before starting the workshop, ensure you have:
    
    ```
 
-3. **Create & activate a virtual environment**:
-   Recommend open VSC, ctrl+shift+p, pick "Python: Create Environment"
 
-4. **Set up Azure AI Foundry**:
+3. **Set up Azure AI Foundry**:
 
    a. **Create Project and Deploy Resources**:
       1. Go to [Azure AI Foundry](https://ai.azure.com)
@@ -77,9 +75,22 @@ Before starting the workshop, ensure you have:
       - `TENANT_ID`: Your tenant ID from Azure portal
       - `SUBSCRIPTION_ID`: Your Azure Subscription
 
+3. **Create & activate a virtual environment in VSC**:
+   1. Open the repo folder via VSC
+   2. Hold your keyboard *ctrl+shift+p*, pick "Python: Create Environment"
+   3. After the Virtual Environment (.venv) is created, type this in the powershell terminal
+   ```bash
+   .venv\Scripts\activate
+   ```
+    
 
 
-5. **Install dependencies**:
+4. **Install dependencies**:
+   You should do the following pip install in the powershell terminal that you have venv activated
+   ```bash
+   (.venv) PS C:\Repo\aifoundry-notebook> 
+   ```
+   
    ```bash
    # Install core Azure AI SDKs and Jupyter requirements
    pip install azure-identity azure-ai-projects azure-ai-inference[opentelemetry] azure-search-documents azure-ai-evaluation azure-monitor-opentelemetry
@@ -110,11 +121,14 @@ Before starting the workshop, ensure you have:
    - Open any notebook and select your Python kernel (.venv)
 
 
+
+
+
 7. **Follow the Learning Path**:
-       - `1-authentication.ipynb`: Set up your Azure credentials
-       - `2-environment_setup.ipynb`: Configure your environment
-       - `3-basic-chat-completion.ipynb`: Learn basic chat operations
-       - `4-agent-chat-completion.ipynb`: Learn Agent chat operations
+   - `1-authentication.ipynb`: Set up your Azure credentials
+   - `2-environment_setup.ipynb`: Configure your environment
+   - `3-basic-chat-completion.ipynb`: Learn basic chat operations
+   - `4-agent-chat-completion.ipynb`: Learn Agent chat operations
        
 ---
 
